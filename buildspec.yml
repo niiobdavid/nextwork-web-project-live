@@ -38,7 +38,7 @@ phases:
 
 artifacts:
   files:
-    - target/nextwork-web-project.war
+    - target/nextwork-web-project-live.war
     - appspec.yml
     - scripts/**/*
   discard-paths: no
